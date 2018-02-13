@@ -4,3 +4,4 @@ The roadmap shows our future plan, the features may be intruduced in future rele
 - Lets Encript
 - Integrate with Istio
 - Integrate Ctrip Apollo
+- Client side support native net/http
