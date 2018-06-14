@@ -4,6 +4,7 @@ The roadmap shows our future plan, the features may be intruduced in future rele
 - Integrate with Istio RDS
 - support routerule based on instance metadata
 - unified instance cache management
+- Pluggable Config center client
 # 0.7
 - Integrate Ctrip Apollo
 - Support websocket client
