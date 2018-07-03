@@ -9,6 +9,7 @@ The roadmap shows our future plan, the features may be intruduced in future rele
 - Integrate Ctrip Apollo
 - Support websocket client
 - Integrate with Istio auth
+- Support Kubernetes service discovery
 
 # 0.8
 - Event Driven
