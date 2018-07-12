@@ -15,3 +15,4 @@ The roadmap shows our future plan, the features may be intruduced in future rele
 # 0.8
 - Event Driven
 - support mutipule protocol ports, so that developer can devide API by ports
+- support custom fallback logic
