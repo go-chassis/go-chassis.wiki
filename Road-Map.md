@@ -5,9 +5,9 @@ The roadmap shows our future plan, the features may be intruduced in future rele
 - support routerule based on instance metadata
 - unified instance cache management
 - Pluggable Config center client
+
 # 0.7
 - Integrate Ctrip Apollo
-- Support websocket client
 - Pluggable auth module
 - Integrate with Istio auth
 - Support Kubernetes service discovery
@@ -16,3 +16,7 @@ The roadmap shows our future plan, the features may be intruduced in future rele
 - Event Driven
 - support mutipule protocol ports, so that developer can devide API by ports
 - support custom fallback logic
+
+# 0.9
+- Integrate with SPIFFLE to secure service communication https://spiffe.io/
+- Support websocket client
