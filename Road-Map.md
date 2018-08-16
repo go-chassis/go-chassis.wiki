@@ -9,11 +9,11 @@ The roadmap shows our future plan, the features may be intruduced in future rele
 # 0.7
 - Integrate Ctrip Apollo
 - Pluggable auth module
-- Integrate with Istio citadel
 - Support Kubernetes service discovery
 - support mutiple protocol ports, so that developer can divide API by ports
 
 # 0.8
+- Integrate with Istio citadel
 - support custom fallback logic
 - Istio LB, circuit breaker, rate limiting support
 
