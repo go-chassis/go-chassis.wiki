@@ -1,17 +1,5 @@
 The roadmap shows our future plan, the features may be intruduced in future release
 
-# 0.6
-- Integrate with Istio RDS
-- support routerule based on instance metadata
-- unified instance cache management
-- Pluggable Config center client
-
-# 0.7
-- Integrate Ctrip Apollo
-- Pluggable auth module
-- Support Kubernetes service discovery
-- support mutiple protocol ports, so that developer can divide API by ports
-
 # 0.8
 - Integrate with Istio citadel
 - support custom fallback logic
@@ -21,3 +9,4 @@ The roadmap shows our future plan, the features may be intruduced in future rele
 - Integrate with SPIFFLE to secure service communication https://spiffe.io/
 - Support websocket client
 - Event Driven
+- support ipv6
