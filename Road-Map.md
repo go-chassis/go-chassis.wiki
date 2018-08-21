@@ -7,7 +7,9 @@ The roadmap shows our future plan, the features may be intruduced in future rele
 
 # 0.9
 - Integrate with SPIFFLE to secure service communication https://spiffe.io/
-- Support websocket client
-- Event Driven
-- support ipv6
 - support custom fallback logic
+
+# 0.10
+- Event Driven
+- Support web socket client
+- support ipv6
