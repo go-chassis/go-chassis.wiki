@@ -2,7 +2,7 @@ The roadmap shows our future plan, the features may be intruduced in future rele
 
 # 0.8
 - Integrate with Istio citadel
-- support custom fallback logic
+
 - Istio LB, circuit breaker, rate limiting support
 
 # 0.9
@@ -10,3 +10,4 @@ The roadmap shows our future plan, the features may be intruduced in future rele
 - Support websocket client
 - Event Driven
 - support ipv6
+- support custom fallback logic
