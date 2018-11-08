@@ -1,13 +1,9 @@
-The roadmap shows our future plan, the features may be intruduced in future release
-
-# 0.9
+The roadmap shows our future plan, the features may be introduced in future release
 
 - support custom fallback logic
-- Istio LB, circuit breaker, rate limiting support
 - Integrate with Istio citadel
-
-# 0.10
 - Event Driven
 - Support web socket client
 - support ipv6
 - Integrate with SPIFFLE to secure service communication https://spiffe.io/
+- unified metrics package
