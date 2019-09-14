@@ -10,3 +10,4 @@ The roadmap shows our future plan, the features may be introduced in future rele
 # 2.0
 - Light weight
 - extract Context out of invocation
+- api rate limiting
