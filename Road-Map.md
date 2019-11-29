@@ -12,3 +12,4 @@ The roadmap shows our future plan, the features may be introduced in future rele
 - extract Context out of invocation
 - api rate limiting
 - use zap as log tool
+- 允许按照protocol server name访问，比如rest:// rest-local://
