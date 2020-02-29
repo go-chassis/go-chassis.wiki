@@ -1,5 +1,5 @@
 # Master
-go chassis use trunk based development, now we are wolking on version 2.0 on master
+go chassis use trunk based development, now we are wolking on version 2.0 on master branch
 
 # 1.8.x
 
