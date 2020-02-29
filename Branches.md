@@ -9,5 +9,5 @@ go chassis use trunk based development, now we are wolking on version 2.0 on mas
 
 # rules
 - if there is any bug or security issue, please check in both branches
-- 1.8.x refuse to merge new feature or any enhancement
+- 1.8.x refuse to merge new feature, enhancement or improvement
 
