@@ -2,7 +2,6 @@ The roadmap shows our future plan, the features may be introduced in future rele
 
 - Integrate with Istio citadel
 - Event Driven
-- Support consul to run together with spring cloud
 - Integrate with SPIFFLE to secure service communication https://spiffe.io/
 
 
@@ -10,4 +9,3 @@ The roadmap shows our future plan, the features may be introduced in future rele
 - Light weight
 - extract Context out of invocation
 - api rate limiting
-- use zap as log tool
