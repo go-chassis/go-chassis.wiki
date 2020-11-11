@@ -1,14 +1,3 @@
-# tianxiaoliang
-
-Introduction: Apache ServiceComb PMC, main author of go-chassis
-
-email: xiaoliang.tian@gmail.com
-
-# dengguojie 
-Introduction: contributor of go chassis
-
-email: denggj7@163.com
-
 # Maintainer
 对go chassis项目的演进和发展做出显著贡献的人。标准：
 - 完成多个关键模块的设计与开发，核心开发人员；
