@@ -12,3 +12,15 @@
 - 扩展插件go-chassis-extension：包含了目前已经支持的插件
 
 # 可以做哪些事情
+
+# 分支管理
+## master
+go chassis use trunk based development, now we are wolking on version 2.0 on master branch
+
+## 1.8.x
+1.8 is the last 1.x release, we still supply bug fix and security fix on version 1.8.x, util 2.x is stable released
+
+## 分支原则
+- if there is any bug or security issue, please check in both branches
+- 1.8.x refuse to merge new feature, enhancement or improvement
+
