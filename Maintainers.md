@@ -13,3 +13,9 @@
 
 # Contributor
 提交过PR并被合并；
+## 如何成为
+- 积极参与社区issue讨论
+- 完善社区文档
+- 提供有价值的 Issue，一般都是一个用户故事“as a xxx，I want xxx，so that xxx”
+- 报告或修复Bug​
+- 为项目撰写源码分析，实践案例，使用指南相关的文章​
