@@ -7,9 +7,9 @@
 从Go chassis的Logo可以看出，我们希望表达的是，go chassis作为云原生应用开发的“轮子”，它的灵活性使得他具备高度的定制化能力，通过不断积累的中间件与插件，让项目与产品跑的更快。
 
 # 社区的项目
-- 核心go-chassis
-- 动态配置框架go-archaius
-- 扩展插件go-chassis-extension：包含了目前已经支持的插件
+- 核心go-chassis：go语言云原生应用开发框架，通过bootstrap，plugin，middleware等多种能力为开发者提供灵活的开发方式
+- 动态配置框架go-archaius： 可以支持配置运行时热加载，在分布式配置系统中起到关键作用。
+- 扩展插件go-chassis-extension：包含了目前已经支持的插件，如gPRC, kubernetes，zipkin等
 
 # 可以做哪些事情
 
