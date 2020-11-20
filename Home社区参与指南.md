@@ -23,7 +23,8 @@ go chassis可以在启动时运行所有的bootstrap插件，开发者可以通�
 ## 插件
 go chassis的几乎所有功能都是插件化的，比如注册发现，配置管理，配额管理，通信协议。开发者可以按需对接自己的后端服务，自己的私有协议或者thrift等协议。
 
-## go chassis架构与能力演进：在社区中开issue记录你的用户故事并讨论如何与go chassis结合
+## go chassis架构与能力演进
+在社区中开issue记录你的用户故事并讨论如何与go chassis结合
 
 # 分支管理
 ## master
