@@ -11,7 +11,16 @@ Go chassis的Logo希望表达的是，go chassis作为云原生应用开发的�
 - 动态配置框架go-archaius： 可以支持配置运行时热加载，在分布式配置系统中起到关键作用。
 - 扩展插件go-chassis-extension：包含了目前已经支持的插件，如gPRC, kubernetes，zipkin等
 
-# 可以做哪些事情
+# 可以做哪些方向：
+## 中间件
+https://go-chassis.readthedocs.io/en/latest/middleware.html
+目前提供了jwt，basicauth，audit等多个插件，也包含限流，金丝雀发布等流向治理相关的插件。开发者可以结合自己地业务场景，贡献显得中间件进来，比如skywalking，oauth2等
+
+## bootstrap
+https://go-chassis.readthedocs.io/en/latest/dev-guides/bootstrap.html
+go chassis可以在启动时运行所有的bootstrap插件，开发者可以通过这个机制对运行时进行任意的灵活定制，加载新的模块，替换已存在的模块等等
+
+## go chassis架构与能力演进：
 
 # 分支管理
 ## master
