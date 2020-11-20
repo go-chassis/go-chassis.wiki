@@ -15,7 +15,7 @@
 - 长时间持续贡献issue，PR。
 - 参与issue列表的维护和讨论；
 - 参与code review，提升代码质量
-- 能够引导Contributor，并指导工作
+- 能够引导Contributor，并指导他们参与社区
 - 参与社区会议，对社区发展有一定了解
 ### 成长方式
 - 对多个技术领域有了解
@@ -25,6 +25,5 @@
 # Maintainer
 对go chassis项目的演进和发展做出显著贡献的人。标准：
 - 完成多个关键模块的设计与开发，核心开发人员；
-- 持续投入，积极参与社区、issue、PR等项目相关事项的维护；
 - 在社区中具有影响力，能够代表go chassis项目参加会议和活动；
-- 能够培养Committer和Contributor；
+- 能够培养Committer和Contributor，并指导他们参与社区
