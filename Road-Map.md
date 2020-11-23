@@ -1,11 +1,14 @@
 The roadmap shows our future plan, the features may be introduced in future release
 
-- Integrate with Istio citadel
-- Event Driven
+
+## Features
+- Integrate with Istio
+- Event Driven to help decouple services and help implement distributed transaction
+- Support SkyWalking
 - Integrate with SPIFFLE to secure service communication https://spiffe.io/
+- traffic mark and governance
+- Support consul
 
-
-# 2.0
-- Light weight
+# Improvement
+- More light weight
 - extract Context out of invocation
-- api rate limiting
