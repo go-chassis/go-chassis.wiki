@@ -2,12 +2,13 @@ The roadmap shows our future plan, the features may be introduced in future rele
 
 
 ## Features
-- Integrate with Istio
+- Support Istio discovery
 - Event Driven to help decouple services and help implement distributed transaction
 - Support SkyWalking
 - Integrate with SPIFFLE to secure service communication https://spiffe.io/
-- traffic mark and governance
-- Support consul
+- Support consul discovery and config
+- traffic governance
+
 # Improvement
 - More light weight
 - extract Context out of invocation
