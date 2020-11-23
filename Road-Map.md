@@ -8,6 +8,8 @@ The roadmap shows our future plan, the features may be introduced in future rele
 - Integrate with SPIFFLE to secure service communication https://spiffe.io/
 - Support consul discovery and config
 - traffic governance
+- Integrate Beego framework
+- Integrate gin framework
 
 # Improvement
 - More light weight
