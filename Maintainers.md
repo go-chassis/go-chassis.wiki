@@ -3,6 +3,7 @@
 # Contributor
 提交过PR并被合并。
 ### 成长方式
+- issue列表大了easy for first contribution的标签，是非常容易解决的问题，可以从这里入手逐步了解工程
 - 积极参与社区issue讨论
 - 完善社区文档
 - 提供有价值的 Issue，一般都是一个用户故事“as a xxx，I want xxx，so that xxx”
